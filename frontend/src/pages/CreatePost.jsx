@@ -10,7 +10,7 @@ const CreatePost = () => {
 
     const formData = new FormData(e.target);
 
-    axios.post('http://localhost:3000/create-post', formData)
+    axios.post('https://post-creation-full-stack.onrender.com/create-post', formData)
       .then((res) => {
         console.log(res.data);
         navigate('/feed');
