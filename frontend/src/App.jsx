@@ -1,18 +1,17 @@
-import React from 'react'
-import {BrowserRouter as Router, Routes, Route} from 'react-router-dom'
-import CreatePost from './pages/CreatePost.jsx'
-import Feed from './pages/Feed.jsx'
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import CreatePost from "./pages/CreatePost";
+import Feed from "./pages/Feed";
 
-const App = () => {
+function App() {
   return (
-    <Router>
+    <BrowserRouter>
       <Routes>
-        <Route path ='/create-post' element={<CreatePost />}/>
-         <Route path ='/feed' element={<Feed/>}/>
+        <Route path="/" element={<CreatePost />} />
+        <Route path="/create-post" element={<CreatePost />} />
+        <Route path="/feed" element={<Feed />} />
       </Routes>
-      </Router>
-
-  )
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;
